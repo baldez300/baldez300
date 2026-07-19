@@ -1,16 +1,59 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**baldez300/baldez300** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Balde
 
-Here are some ideas to get you started:
+**Software Engineer · Full-Stack Developer · Based in Helsinki, Finland**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building practical web and mobile products with modern tools, clean UI, and AI-assisted workflows.
+
+[Portfolio](https://baldez300.github.io/baldez-website/) ·
+[LinkedIn](https://www.linkedin.com/in/balde-mamadou-5a4a75209) ·
+[ArkiEtu](https://arkietu.fi/) ·
+[YouTube](https://www.youtube.com/@bal-dez-one)
+
+</div>
+
+```txt
+Balde@helsinki
+────────────────────────────────────────
+Role:        Software Engineer / Full-Stack Developer
+Education:   ICT Engineering graduate, Metropolia UAS
+Location:    Helsinki, Finland
+Status:      Building · Learning · Testing · Shipping
+
+Frontend:    React, Next.js, TypeScript, JavaScript, HTML, CSS
+Mobile:      Flutter, Dart
+Cloud:       Google Cloud Platform (GCP): Firebase Hosting, Firebase services
+Backend:     Node.js, REST APIs, SQL, MongoDB, PostgreSQL
+Tools:       Git, GitHub, VS Code, Android Studio, Linux
+AI:          AI-assisted coding, debugging, UI/UX iteration, product iteration
+
+Featured:    ArkiEtu
+Content:     Video demos, tutorials, project walkthroughs
+```
+
+<p>
+  <a href="https://arkietu.fi/">
+    <img src="https://img.shields.io/badge/Live-ArkiEtu-22c55e?style=for-the-badge" />
+  </a>
+  <br /><br />
+  <a href="https://baldez300.github.io/baldez-website/">
+    <img src="https://img.shields.io/badge/Portfolio-Website-blue?style=for-the-badge" />
+  </a>
+  <br /><br />
+  <a href="https://github.com/baldez300">
+    <img src="https://img.shields.io/badge/GitHub-baldez300-181717?style=for-the-badge&logo=github" />
+  </a>
+  <br /><br />
+  <a href="https://www.linkedin.com/in/balde-mamadou-5a4a75209">
+    <img src="https://img.shields.io/badge/LinkedIn-Mamadou_Balde-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <br /><br />
+  <a href="https://www.youtube.com/@bal-dez-one">
+    <img src="https://img.shields.io/badge/YouTube-Video_Demos_&_Tutorials-FF0000?style=for-the-badge&logo=youtube" />
+  </a>
+</p>
+
+---
+
+Thanks for visiting my GitHub profile.
