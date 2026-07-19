@@ -41,10 +41,6 @@ Content:     Video demos, tutorials, project walkthroughs
     <img src="https://img.shields.io/badge/Portfolio-Website-blue?style=for-the-badge" />
   </a>
   <br /><br />
-  <a href="https://github.com/baldez300">
-    <img src="https://img.shields.io/badge/GitHub-baldez300-181717?style=for-the-badge&logo=github" />
-  </a>
-  <br /><br />
   <a href="https://www.linkedin.com/in/balde-mamadou-5a4a75209">
     <img src="https://img.shields.io/badge/LinkedIn-Mamadou_Balde-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
