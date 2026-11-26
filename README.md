@@ -21,10 +21,10 @@ Education:   ICT Engineering graduate, Metropolia UAS
 Location:    Helsinki, Finland
 Status:      Building · Learning · Testing · Shipping
 
-Frontend:    React, Next.js, TypeScript, JavaScript, HTML, CSS
+Frontend:    React, Next.js, TypeScript, JavaScript, Python, HTML, CSS
 Mobile:      Flutter, Dart
 Cloud:       Google Cloud Platform (GCP): Firebase Hosting, Firebase services
-Backend:     Node.js, REST APIs, SQL, MongoDB, PostgreSQL
+Backend:     Node.js, Python, REST APIs, SQL, MongoDB, PostgreSQL
 Tools:       Git, GitHub, VS Code, Android Studio, Linux
 AI:          AI-assisted coding, debugging, UI/UX iteration, product iteration
 
