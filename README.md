@@ -50,8 +50,8 @@ Content:     Video demos, tutorials, project walkthroughs
     <img src="https://img.shields.io/badge/YouTube-Video_Demos_&_Tutorials-FF0000?style=for-the-badge&logo=youtube" />
   </a>
   <br /><br />
-    <a href="https://balde-games.itch.io/balde-space-invaders">
-    <img src="https://img.shields.io/badge/Live-ArkiEtu-22c55e?style=for-the-badge" />
+  <a href="https://balde-games.itch.io/balde-space-invaders">
+    <img src="" />
   </a>
 </p>
 
