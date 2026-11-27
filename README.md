@@ -10,6 +10,7 @@ Building practical web and mobile products with modern tools, clean UI, and AI-a
 [LinkedIn](https://www.linkedin.com/in/balde-mamadou-5a4a75209) ·
 [ArkiEtu](https://arkietu.fi/) ·
 [YouTube](https://www.youtube.com/@bal-dez-one)
+[Balde Space Invaders – Python, Pygame, Browser](https://balde-games.itch.io/balde-space-invaders)
 
 </div>
 
