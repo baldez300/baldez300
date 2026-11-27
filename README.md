@@ -51,8 +51,7 @@ Content:     Video demos, tutorials, project walkthroughs
   </a>
   <br /><br />
   <a href="https://balde-games.itch.io/balde-space-invaders">
-    <img src="https://img.shields.io/badge/Play-Balde_Space_Invaders-FA5C5C?style=for-the-badge&amp;logo=itchdotio&amp;logoColor=white"
-         alt="Play Balde Space Invaders on itch.io" />
+    <img src="https://img.shields.io/badge/Play-Balde_Space_Invaders-FA5C5C?style=for-the-badge" alt="Play Balde Space Invaders on itch.io" />
   </a>
 </p>
 
