@@ -9,7 +9,7 @@ Building practical web and mobile products with modern tools, clean UI, and AI-a
 [Portfolio](https://baldez300.github.io/baldez-website/) ·
 [LinkedIn](https://www.linkedin.com/in/balde-mamadou-5a4a75209) ·
 [ArkiEtu](https://arkietu.fi/) ·
-[YouTube](https://www.youtube.com/@bal-dez-one)
+[YouTube](https://www.youtube.com/@bal-dez-one) ·
 [Balde Space Invaders – Python, Pygame, Browser](https://balde-games.itch.io/balde-space-invaders)
 
 </div>
@@ -48,6 +48,10 @@ Content:     Video demos, tutorials, project walkthroughs
   <br /><br />
   <a href="https://www.youtube.com/@bal-dez-one">
     <img src="https://img.shields.io/badge/YouTube-Video_Demos_&_Tutorials-FF0000?style=for-the-badge&logo=youtube" />
+  </a>
+  <br /><br />
+    <a href="https://balde-games.itch.io/balde-space-invaders">
+    <img src="https://img.shields.io/badge/Live-ArkiEtu-22c55e?style=for-the-badge" />
   </a>
 </p>
 
